@@ -2,8 +2,6 @@
 
 using namespace std;
 
-
-
 void EncodingMapInit(EncodingMap& map, PrefixTree root, const string& code) {
 	if (root == nullptr) return;
 	if ((root -> left == nullptr) && (root -> right == nullptr)) {
@@ -14,7 +12,6 @@ void EncodingMapInit(EncodingMap& map, PrefixTree root, const string& code) {
 	EncodingMapInit(map, root -> left, code + "0");
 	EncodingMapInit(map, root -> right, code + "1");
 };
-
 
 void WriteHeader(TCharFreqArr& freqArr, std::ofstream& outBinFile) {
     uint16_t alphabetSize = static_cast<uint16_t>(freqArr.size());
@@ -94,19 +91,18 @@ void DoShannonFanoDecode(std::ifstream& binFile, std::ofstream& outTextFile) {
             }
         }
     }
-    DeleteSFPrefixTree(root);
+    DeletePrefixTree(root);
 }
 
 void DoShannonFanoEncode(ifstream& textFile, ofstream& outBinFile) {
-	string code = "";
 	EncodingMap map;
 	TCharFreqArr FreqArray;
 	PrefixTree root = nullptr;
 	CharFreqArrInit(FreqArray, textFile); 
 	if (FreqArray.empty()) return;
 	BuildSFPrefixTree(root, FreqArray, 0, FreqArray.size() - 1);
-	EncodingMapInit(map, root, code);
-	DeleteSFPrefixTree(root);
+	EncodingMapInit(map, root, "");
+	DeletePrefixTree(root);
 	WriteHeader(FreqArray, outBinFile);
 	WriteData(map, textFile, outBinFile);
 };

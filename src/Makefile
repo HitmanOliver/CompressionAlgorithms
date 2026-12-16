@@ -2,7 +2,7 @@ GCC = g++
 FLAGS = -std=c++17 -Wall -Wextra -O2
 
 TARGET = archiver
-SRCS = main.cpp FrequencyAnalyzer.cpp PrefixTree.cpp ShannonFano.cpp
+SRCS = main.cpp FrequencyAnalyzer.cpp PrefixTree.cpp ShannonFano.cpp Huffman.cpp
 OBJS = $(SRCS:.cpp=.o)
 
 all: $(TARGET)

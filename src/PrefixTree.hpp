@@ -11,6 +11,12 @@ using PrefixTree = Node*;
 
 // Shannon-Fano prefix tree
 void BuildSFPrefixTree(PrefixTree& root, TCharFreqArr& arr, int left, int right);
-void DeleteSFPrefixTree(PrefixTree& root);
+// Huffman prefix tree
+void BuildHuffmanPrefixTree(PrefixTree& root, const TCharFreqArr& arr);
+
+void DeletePrefixTree(PrefixTree& root);
+
+
+
 
 

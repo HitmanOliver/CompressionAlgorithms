@@ -39,10 +39,10 @@ void BuildSFPrefixTree(PrefixTree& root, TCharFreqArr& arr, int left, int right)
 	BuildSFPrefixTree(root -> right, arr, mid + 1, right);
 };
 
-void DeleteSFPrefixTree(PrefixTree& root) {
+void DeletePrefixTree(PrefixTree& root) {
 	if (root == nullptr) return;
-	DeleteSFPrefixTree(root -> left);
-	DeleteSFPrefixTree(root -> right);
+	DeletePrefixTree(root -> left);
+	DeletePrefixTree(root -> right);
 	delete root;
 	root = nullptr;
 }
