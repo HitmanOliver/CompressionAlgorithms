@@ -7,7 +7,7 @@
 #include "Huffman.hpp"
 
 using namespace std;
-using namespace std;
+
 namespace fs = filesystem;
 
 
