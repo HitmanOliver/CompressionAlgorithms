@@ -6,13 +6,13 @@
 
 ```text
 ├── src/
-│   ├── main.cpp                  # Точка входа, парсинг аргументов CLI и вывод статистики
-│   ├── FrequencyAnalyzer.hpp/cpp # Однопроходный подсчёт частот символов и сортировка
-│   ├── PrefixTree.hpp/cpp        # Структура узла дерева, построение дерева Шеннона–Фано, очистка памяти
-│   ├── ShannonFano.hpp/cpp       # Кодировщик и декодировщик Шеннона–Фано, работа с заголовком и битами
-│   ├── Huffman.hpp/cpp           # Построение дерева Хаффмана (std::priority_queue), кодер и декодер
-│   └── Makefile                  # Сценарий автоматической сборки проекта
-├── tests/                        # Тестовые текстовые файлы
+│   ├── main.cpp                  
+│   ├── FrequencyAnalyzer.hpp/cpp 
+│   ├── PrefixTree.hpp/cpp        
+│   ├── ShannonFano.hpp/cpp      
+│   ├── Huffman.hpp/cpp           
+│   └── Makefile                 
+├── tests/                        
 └── .gitignore
 ```  
 
